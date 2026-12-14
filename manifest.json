@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GPT Standard Voice",
+  "version": "0.5.2",
+  "description": "使用 ChatGPT 原生听写和朗读，实现可调停顿的语音循环。",
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*"],
+    "js": ["chatgpt.js", "core.js", "content.js"],
+    "css": ["style.css"],
+    "run_at": "document_idle"
+  }]
+}
